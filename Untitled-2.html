@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balcone sul Mare — Salerno · Sunnyflats</title>
+  <meta name="description" content="Appartamento panoramico con balcone a Salerno, porta della Costiera Amalfitana. Prenota direttamente con Sunnyflats.">
+  <link rel="icon" type="image/png" href="solemini.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html#home"       onclick="closeMobile()">Home</a>
+  <a href="index.html#locations"  onclick="closeMobile()">Location</a>
+  <a href="index.html#apartments" onclick="closeMobile()">Appartamenti</a>
+  <a href="index.html#info"       onclick="closeMobile()">Info</a>
+  <a href="index.html#reviews"    onclick="closeMobile()">Recensioni</a>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar scrolled" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="SUNNY__1_-removebg-preview.png" alt="Sunnyflats" onerror="this.style.display='none'">
+    <span class="nav-logo-text">Sunnyflats</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#home">Home</a></li>
+    <li><a href="index.html#locations">Location</a></li>
+    <li><a href="index.html#apartments">Appartamenti</a></li>
+    <li><a href="index.html#info">Info</a></li>
+    <li><a href="index.html#reviews">Recensioni</a></li>
+  </ul>
+  <div class="nav-socials">
+    <a href="https://www.airbnb.it" target="_blank" class="social-btn" title="Airbnb">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 4.5c1.243 0 2.25 1.007 2.25 2.25S13.243 9 12 9 9.75 7.993 9.75 6.75 10.757 4.5 12 4.5zm5.25 13.5H6.75a.75.75 0 01-.75-.75c0-3.722 2.695-6.75 6-6.75s6 3.028 6 6.75a.75.75 0 01-.75.75z"/></svg>
+    </a>
+    <a href="https://wa.me/39XXXXXXXXXX" target="_blank" class="social-btn" title="WhatsApp">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+    <a href="https://www.instagram.com" target="_blank" class="social-btn" title="Instagram">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <button class="lightbox-prev" onclick="lightboxNav(-1)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="">
+    <button class="lightbox-next" onclick="lightboxNav(1)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+    <p class="lightbox-counter" id="lightboxCounter"></p>
+    <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+  </div>
+</div>
+
+<!-- ===== DETAIL PAGE ===== -->
+<div class="detail-page">
+  <a href="index.html#apartments" class="back-link">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    Tutti gli appartamenti
+  </a>
+
+  <!-- Gallery -->
+  <div class="gallery-grid" style="margin-top: 16px; position: relative;">
+    <div class="gallery-item" onclick="openLightbox(0)">
+      <img src="IMMAGINI/salerno (1).jpg" alt="Balcone sul Mare Salerno" loading="lazy">
+    </div>
+    <div class="gallery-item" onclick="openLightbox(1)">
+      <img src="IMMAGINI/salerno (2).jpg" alt="Salerno" loading="lazy">
+    </div>
+    <div class="gallery-item" onclick="openLightbox(2)">
+      <img src="IMMAGINI/salerno (3).jpg" alt="Salerno" loading="lazy">
+    </div>
+    <div class="gallery-item" onclick="openLightbox(3)">
+      <img src="IMMAGINI/salerno (4).jpg" alt="Salerno" loading="lazy">
+    </div>
+    <div class="gallery-item" onclick="openLightbox(4)" style="position:relative;">
+      <img src="IMMAGINI/salerno (5).jpg" alt="Salerno" loading="lazy">
+      <span class="gallery-see-all" onclick="event.stopPropagation(); openLightbox(0)">Vedi tutte le foto</span>
+    </div>
+  </div>
+
+  <!-- Body -->
+  <div class="detail-body">
+    <div class="detail-main">
+      <p class="detail-breadcrumb"><a href="index.html">Home</a> › <a href="index.html#apartments">Appartamenti</a> › Balcone sul Mare</p>
+      <h1 class="detail-title">Balcone sul Mare — Salerno</h1>
+      <p class="detail-location">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Salerno, Campania — porta della Costiera Amalfitana
+      </p>
+
+      <div class="detail-tags">
+        <span class="detail-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+          Fino a 3 ospiti
+        </span>
+        <span class="detail-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+          1 camera da letto
+        </span>
+        <span class="detail-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10H7z"/><path d="M5 5h14a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg>
+          1 bagno
+        </span>
+        <span class="detail-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/></svg>
+          Balcone panoramico
+        </span>
+        <span class="detail-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          Parcheggio privato
+        </span>
+      </div>
+
+      <div class="detail-divider"></div>
+
+      <h3 class="detail-section-title">L'appartamento</h3>
+      <p class="detail-desc">
+        Un appartamento sospeso tra il cielo e il mare della Costiera Amalfitana. Il balcone panoramico è senza dubbio il cuore di questo spazio: dal mattino con il caffè alla sera con un calice di Falanghina, la vista sul Golfo di Salerno non smette mai di stupire.
+        <br><br>
+        Interni curati con tocchi mediterranei, cucina completamente equipaggiata e zona notte confortevole. A disposizione degli ospiti anche il parcheggio privato, rarità preziosa in questo angolo della Campania.
+        <br><br>
+        Da qui, Positano è a 40 minuti di traghetto, Amalfi a 1 ora, Paestum a 30 minuti. Ma spesso i nostri ospiti raccontano di non voler mai partire dal balcone.
+      </p>
+
+      <div class="detail-divider"></div>
+
+      <h3 class="detail-section-title">Servizi inclusi</h3>
+      <div class="amenities-full">
+        <div class="amenity-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0114.08 0"/><path d="M1.42 9a16 16 0 0121.16 0"/><path d="M8.53 16.11a6 6 0 016.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg> WiFi ad alta velocità</div>
+        <div class="amenity-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Cucina completa attrezzata</div>
+        <div class="amenity-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Aria condizionata</div>
+        <div class="amenity-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg> Parcheggio privato</div>
+        <div class="amenity-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/></svg> Balcone panoramico</div>
+        <div class="amenity-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg> Smart TV</div>
+        <div class="amenity-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Lenzuola e asciugamani</div>
+        <div class="amenity-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg> Self check-in digitale</div>
+      </div>
+
+      <div class="detail-divider"></div>
+
+      <h3 class="detail-section-title">Check-in & Check-out</h3>
+      <div style="display:flex; gap:16px; flex-wrap:wrap; margin-top:12px;">
+        <div class="checkin-card" style="flex:1; min-width:120px;">
+          <p class="time">15:00</p>
+          <p class="label">Check-in</p>
+        </div>
+        <div class="checkin-card" style="flex:1; min-width:120px;">
+          <p class="time">11:00</p>
+          <p class="label">Check-out</p>
+        </div>
+      </div>
+
+      <div class="detail-divider"></div>
+
+      <h3 class="detail-section-title">Posizione</h3>
+      <p class="detail-desc" style="margin-bottom:16px;">
+        Nel centro di Salerno, a 5 minuti dal lungomare e dal porto (imbarchi per la Costiera), a pochi minuti dal centro storico medievale.
+      </p>
+      <div class="detail-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12225.0!2d14.7681!3d40.6824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x133bbce1e4ca43fb%3A0x4b9f6517e9b38ba0!2sSalerno!5e0!3m2!1sit!2sit!4v1620000000001"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Posizione appartamento Salerno">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div>
+      <div class="booking-card">
+        <p class="booking-price">Da €95 <span>/ notte</span></p>
+        <div class="booking-rating">
+          <span style="color:var(--gold);">★★★★★</span>
+          4.96 · 38 recensioni · <strong>Superhost</strong>
+        </div>
+
+        <div class="booking-dates">
+          <div class="booking-date-field">
+            <label for="checkin">Check-in</label>
+            <input type="date" id="checkin">
+          </div>
+          <div class="booking-date-field">
+            <label for="checkout">Check-out</label>
+            <input type="date" id="checkout">
+          </div>
+        </div>
+
+        <div class="booking-guests">
+          <div>
+            <label>Ospiti</label>
+            <span id="guestCount">2 ospiti</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <button onclick="changeGuests(-1)" style="width:28px;height:28px;border-radius:50%;border:1px solid var(--sand);background:none;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;">−</button>
+            <button onclick="changeGuests(1)"  style="width:28px;height:28px;border-radius:50%;border:1px solid var(--sand);background:none;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;">+</button>
+          </div>
+        </div>
+
+        <button class="booking-btn" onclick="window.location.href='mailto:info@sunnyflats.it?subject=Richiesta%20prenotazione%20Salerno'">
+          Richiedi Prenotazione Diretta
+        </button>
+        <button class="booking-btn airbnb" onclick="window.open('https://www.airbnb.it','_blank')">
+          Prenota su Airbnb
+        </button>
+        <a href="https://wa.me/39XXXXXXXXXX?text=Ciao!%20Sono%20interessato%20all'appartamento%20di%20Salerno." target="_blank" class="booking-btn wa">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Scrivici su WhatsApp
+        </a>
+        <p class="booking-note">Nessuna commissione · Prenotazione diretta · Risposta entro 1 ora</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="fab-wrap">
+  <button class="fab-btn fab-top visible" id="fabTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Torna su">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+  <a href="https://wa.me/39XXXXXXXXXX?text=Ciao!%20Sono%20interessato%20all'appartamento%20di%20Salerno." target="_blank" class="fab-btn fab-wa" title="WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<script>
+// ---- Navbar ----
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 10);
+});
+
+// ---- Mobile menu ----
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+function closeMobile() {
+  hamburger.classList.remove('active');
+  mobileMenu.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ---- Lightbox ----
+const images = [
+  'IMMAGINI/salerno (1).jpg','IMMAGINI/salerno (2).jpg','IMMAGINI/salerno (3).jpg',
+  'IMMAGINI/salerno (4).jpg','IMMAGINI/salerno (5).jpg','IMMAGINI/salerno (6).jpg',
+  'IMMAGINI/salerno (7).jpg','IMMAGINI/salerno (8).jpg','IMMAGINI/salerno (9).jpg',
+  'IMMAGINI/salerno (10).jpg','IMMAGINI/salerno (11).jpg','IMMAGINI/salerno (12).jpg',
+  'IMMAGINI/salerno (13).jpg','IMMAGINI/salerno (14).jpg','IMMAGINI/salerno (15).jpg',
+  'IMMAGINI/salerno (16).jpg','IMMAGINI/salerno (17).jpg','IMMAGINI/salerno (18).jpg'
+];
+let currentIdx = 0;
+
+function buildThumbs() {
+  const container = document.getElementById('lightboxThumbs');
+  container.innerHTML = '';
+  images.forEach((src, i) => {
+    const img = document.createElement('img');
+    img.src = src; img.className = 'lightbox-thumb';
+    img.alt = 'Foto ' + (i+1);
+    img.addEventListener('click', () => setLightboxImg(i));
+    if (i === currentIdx) img.classList.add('active');
+    container.appendChild(img);
+  });
+}
+
+function setLightboxImg(idx) {
+  currentIdx = idx;
+  document.getElementById('lightboxImg').src = images[idx];
+  document.getElementById('lightboxCounter').textContent = (idx+1) + ' / ' + images.length;
+  document.querySelectorAll('.lightbox-thumb').forEach((t,i) => t.classList.toggle('active', i === idx));
+  const thumb = document.querySelectorAll('.lightbox-thumb')[idx];
+  if (thumb) thumb.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+}
+
+function openLightbox(idx) {
+  currentIdx = idx;
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  buildThumbs();
+  setLightboxImg(idx);
+}
+
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function lightboxNav(dir) {
+  setLightboxImg((currentIdx + dir + images.length) % images.length);
+}
+
+document.addEventListener('keydown', e => {
+  if (!document.getElementById('lightbox').classList.contains('open')) return;
+  if (e.key === 'ArrowLeft') lightboxNav(-1);
+  if (e.key === 'ArrowRight') lightboxNav(1);
+  if (e.key === 'Escape') closeLightbox();
+});
+
+let touchStartX = 0;
+document.getElementById('lightbox').addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; });
+document.getElementById('lightbox').addEventListener('touchend', e => {
+  const diff = touchStartX - e.changedTouches[0].clientX;
+  if (Math.abs(diff) > 50) lightboxNav(diff > 0 ? 1 : -1);
+});
+
+document.getElementById('lightbox').addEventListener('click', function(e) {
+  if (e.target === this) closeLightbox();
+});
+
+// ---- Guests counter ----
+let guests = 2;
+function changeGuests(delta) {
+  guests = Math.max(1, Math.min(3, guests + delta));
+  document.getElementById('guestCount').textContent = guests + (guests === 1 ? ' ospite' : ' ospiti');
+}
+</script>
+
+</body>
+</html>
