@@ -3,633 +3,340 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sunnyflats — Case Vacanze Premium in Liguria e Campania</title>
-  <meta name="description" content="Appartamenti vacanza di lusso a La Spezia vicino alle Cinque Terre e Salerno vicino alla Costiera Amalfitana. Prenota direttamente con Sunnyflats.">
-  <meta name="keywords" content="affitti vacanze La Spezia, appartamenti Cinque Terre, casa vacanze Salerno, Costiera Amalfitana affitti, Sunnyflats">
-  <link rel="icon" type="image/png" href="solemini.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <title>Sunnyflats – Case Vacanze</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
 
-<!-- ===== MOBILE MENU ===== -->
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#home"       onclick="closeMobile()">Home</a>
-  <a href="#locations"  onclick="closeMobile()">Location</a>
-  <a href="#apartments" onclick="closeMobile()">Appartamenti</a>
-  <a href="#info"       onclick="closeMobile()">Info</a>
-  <a href="#reviews"    onclick="closeMobile()">Recensioni</a>
-  <div class="mobile-menu-socials">
-    <a href="https://www.airbnb.it" target="_blank" class="social-btn" title="Airbnb">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 4.5c1.243 0 2.25 1.007 2.25 2.25S13.243 9 12 9 9.75 7.993 9.75 6.75 10.757 4.5 12 4.5zm5.25 13.5H6.75a.75.75 0 01-.75-.75c0-3.722 2.695-6.75 6-6.75s6 3.028 6 6.75a.75.75 0 01-.75.75z"/></svg>
+<header id="navbar">
+  <div class="nav-container">
+
+    <a href="index.html" class="logo">
+      <img src="SUNNY__1_-removebg-preview.png" alt="Sunnyflats logo" onerror="this.style.display='none'">
     </a>
-    <a href="https://wa.me/39XXXXXXXXXX" target="_blank" class="social-btn" title="WhatsApp">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-    </a>
-    <a href="https://www.instagram.com" target="_blank" class="social-btn" title="Instagram">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-    </a>
-  </div>
-</div>
 
-<!-- ===== NAVBAR ===== -->
-<nav class="navbar" id="navbar">
-  <a href="index.html" class="nav-logo">
-    <img src="SUNNY__1_-removebg-preview.png" alt="Sunnyflats" onerror="this.style.display='none'">
-    <span class="nav-logo-text">Sunnyflats</span>
-  </a>
-
-  <ul class="nav-links">
-    <li><a href="#home">Home</a></li>
-    <li><a href="#locations">Location</a></li>
-    <li><a href="#apartments">Appartamenti</a></li>
-    <li><a href="#info">Info</a></li>
-    <li><a href="#reviews">Recensioni</a></li>
-  </ul>
-
-  <div class="nav-socials">
-    <a href="https://www.airbnb.it" target="_blank" class="social-btn" title="Airbnb">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 4.5c1.243 0 2.25 1.007 2.25 2.25S13.243 9 12 9 9.75 7.993 9.75 6.75 10.757 4.5 12 4.5zm5.25 13.5H6.75a.75.75 0 01-.75-.75c0-3.722 2.695-6.75 6-6.75s6 3.028 6 6.75a.75.75 0 01-.75.75z"/></svg>
-    </a>
-    <a href="https://wa.me/39XXXXXXXXXX" target="_blank" class="social-btn" title="WhatsApp">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-    </a>
-    <a href="https://www.instagram.com" target="_blank" class="social-btn" title="Instagram">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-    </a>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-
-<!-- ===== HERO ===== -->
-<section class="hero" id="home">
-  <div class="hero-bg" id="heroBg"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <p class="hero-eyebrow">Liguria · Campania · Italia</p>
-    <h1 class="hero-title">La tua vacanza<br><em>sul mare</em></h1>
-    <p class="hero-subtitle">Appartamenti premium in luoghi straordinari. Cinque Terre e Costiera Amalfitana.</p>
-    <a href="#apartments" class="hero-cta">
-      Scopri gli appartamenti
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-  </div>
-  <div class="hero-scroll">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-    Scorri
-  </div>
-</section>
-
-<!-- ===== SEARCH BAR ===== -->
-<div style="padding: 0 40px 70px; max-width: 1100px; margin: 0 auto;">
-  <div class="search-bar reveal" id="searchBar">
-    <div class="search-field">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-      <select>
-        <option value="">Tutte le location</option>
-        <option value="laspezia">La Spezia — Cinque Terre</option>
-        <option value="salerno">Salerno — Costa Amalfitana</option>
-      </select>
-    </div>
-    <div class="search-field">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-      <input type="date" placeholder="Check-in">
-    </div>
-    <div class="search-field">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-      <input type="date" placeholder="Check-out">
-    </div>
-    <div class="search-field">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-      <select>
-        <option value="">Ospiti</option>
-        <option value="1">1 ospite</option>
-        <option value="2">2 ospiti</option>
-        <option value="3">3 ospiti</option>
-        <option value="4">4 ospiti</option>
-      </select>
-    </div>
-    <button class="search-btn" onclick="scrollToApartments()">Cerca</button>
-  </div>
-</div>
-
-<!-- ===== LOCATIONS ===== -->
-<section id="locations" style="padding: 0 0 100px;">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 0 40px;">
-    <div class="section-header reveal">
-      <span class="section-label">Le Nostre Location</span>
-      <h2 class="section-title">Destinazioni <em>da sogno</em></h2>
-      <p class="section-sub">Tra mare e storia, in due dei luoghi più belli d'Italia.</p>
-    </div>
-
-    <!-- La Spezia -->
-    <div class="location-block reveal">
-      <div class="location-intro">
-        <div>
-          <h3>La Spezia <span style="font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300; font-size:20px; color:var(--mist);">— Liguria</span></h3>
-          <p>Splendida costa ligure, porta delle Cinque Terre e del Golfo dei Poeti. Borghi colorati, sentieri panoramici e mare cristallino.</p>
-        </div>
-      </div>
-      <div class="loc-slider-wrap">
-        <div class="slider-nav">
-          <button class="slider-btn prev-btn" onclick="slideLeft(this)">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
-          </button>
-          <button class="slider-btn next-btn" onclick="slideRight(this)">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
-          </button>
-        </div>
-        <div class="loc-slider" id="sliderSpezia">
-          <div class="loc-slide"><img src="IMMAGINI/5terre (1).jpg" alt="Cinque Terre" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/5terre (2).jpg" alt="Cinque Terre" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/5terre (3).jpg" alt="Cinque Terre" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/5terre (4).jpg" alt="Cinque Terre" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/5terre (5).jpg" alt="Cinque Terre" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/5terre (6).jpg" alt="Cinque Terre" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/5terre (7).jpg" alt="Cinque Terre" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/5terre (8).jpg" alt="Cinque Terre" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/5terre2.jpg"    alt="Cinque Terre" loading="lazy"><div class="loc-slide-overlay"></div></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Salerno -->
-    <div class="location-block reveal">
-      <div class="location-intro">
-        <div>
-          <h3>Salerno <span style="font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:300; font-size:20px; color:var(--mist);">— Campania</span></h3>
-          <p>Porta della Costiera Amalfitana con viste mozzafiato. Positano, Ravello, Paestum: tutto a portata di mano.</p>
-        </div>
-      </div>
-      <div class="loc-slider-wrap">
-        <div class="slider-nav">
-          <button class="slider-btn prev-btn" onclick="slideLeft(this)">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
-          </button>
-          <button class="slider-btn next-btn" onclick="slideRight(this)">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
-          </button>
-        </div>
-        <div class="loc-slider" id="sliderSalerno">
-          <div class="loc-slide"><img src="IMMAGINI/istockphoto-1125971379-612x612.jpg" alt="Salerno" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/istockphoto-1167644092-612x612.jpg" alt="Salerno" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/istockphoto-1199574969-612x612.jpg" alt="Salerno" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/istockphoto-1422561603-612x612.jpg" alt="Salerno" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/istockphoto-1507300496-612x612.jpg" alt="Salerno" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/salerno.jpg"  alt="Salerno" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/salerno2.jpg" alt="Salerno" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/salerno3.jpg" alt="Salerno" loading="lazy"><div class="loc-slide-overlay"></div></div>
-          <div class="loc-slide"><img src="IMMAGINI/street-scape-positano-italy.jpg" alt="Positano" loading="lazy"><div class="loc-slide-overlay"></div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== APARTMENTS ===== -->
-<section id="apartments">
-  <div style="max-width: 1200px; margin: 0 auto;">
-    <div class="section-header reveal">
-      <span class="section-label">I Nostri Appartamenti</span>
-      <h2 class="section-title">Spazi <em>pensati per te</em></h2>
-      <p class="section-sub">Selezione curata di alloggi premium con vista e comfort superiori.</p>
-    </div>
-    <div class="apt-grid">
-
-      <!-- Card 1 — La Spezia -->
-      <div class="apt-card reveal" onclick="window.location.href='appartamento-laspezia.html'">
-        <div class="apt-card-img">
-          <img src="IMMAGINI/la spezia (1).jpg" alt="Appartamento La Spezia" loading="lazy">
-
-          <span class="apt-badge">Cinque Terre</span>
-          <span class="apt-fav">♡</span>
-        </div>
-        <div class="apt-card-body">
-          <p class="apt-location">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline;vertical-align:middle;margin-right:4px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            La Spezia, Liguria
-          </p>
-          <h3 class="apt-name">Vista Golfo — La Spezia</h3>
-          <p class="apt-desc">Appartamento luminoso con vista sul Golfo dei Poeti. A pochi minuti dalle Cinque Terre, arredato con gusto raffinato.</p>
-          <div class="apt-amenities">
-            <span class="amenity-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0114.08 0"/><path d="M1.42 9a16 16 0 0121.16 0"/><path d="M8.53 16.11a6 6 0 016.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>WiFi</span>
-            <span class="amenity-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Cucina</span>
-            <span class="amenity-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>A/C</span>
-            <span class="amenity-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>Vista mare</span>
-          </div>
-          <div class="apt-footer">
-            <span class="apt-guests">Max <strong>4 ospiti</strong> · 2 camere</span>
-            <a href="Untitled-1.html">
-            <button class="apt-btn">
-              Dettagli
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
-           </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 2 — Salerno -->
-      <div class="apt-card reveal" onclick="window.location.href='appartamento-salerno.html'">
-        <div class="apt-card-img">
-          <img src="IMMAGINI/salerno (1).jpg" alt="Appartamento Salerno" loading="lazy">
-          <span class="apt-badge">Costa Amalfitana</span>
-          <span class="apt-fav">♡</span>
-        </div>
-        <div class="apt-card-body">
-          <p class="apt-location">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline;vertical-align:middle;margin-right:4px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Salerno, Campania
-          </p>
-          <h3 class="apt-name">Balcone sul Mare — Salerno</h3>
-          <p class="apt-desc">Appartamento panoramico con balcone privato e cucina completa. Porta d'accesso privilegiata alla Costiera Amalfitana.</p>
-          <div class="apt-amenities">
-            <span class="amenity-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0114.08 0"/><path d="M1.42 9a16 16 0 0121.16 0"/><path d="M8.53 16.11a6 6 0 016.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>WiFi</span>
-            <span class="amenity-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Cucina</span>
-            <span class="amenity-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>A/C</span>
-            <span class="amenity-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>Parcheggio</span>
-          </div>
-          <div class="apt-footer">
-            <span class="apt-guests">Max <strong>3 ospiti</strong> · 1 camera</span>
-            <a href="Untitled-2.html">
-            <button class="apt-btn">
-              Dettagli
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button></a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===== REVIEWS ===== -->
-<section id="reviews">
-  <div style="max-width: 1200px; margin: 0 auto;">
-    <div class="section-header reveal">
-      <span class="section-label">Recensioni</span>
-      <h2 class="section-title">Cosa dicono i <em>nostri ospiti</em></h2>
-      <p class="section-sub">Valutazione media 4.97/5 · Superhost certificato Airbnb</p>
-    </div>
-    <div class="reviews-grid">
-
-      <div class="review-card reveal" style="animation-delay:.1s">
-        <span class="superhost-badge">★ Superhost</span>
-        <div class="review-quote">"</div>
-        <div class="review-stars">
-          <span class="star" style="animation-delay:.1s">★</span>
-          <span class="star" style="animation-delay:.2s">★</span>
-          <span class="star" style="animation-delay:.3s">★</span>
-          <span class="star" style="animation-delay:.4s">★</span>
-          <span class="star" style="animation-delay:.5s">★</span>
-        </div>
-        <p class="review-text">Vacanza perfetta! L'appartamento era pulito, elegante e con una vista spettacolare sul golfo. Torneremo sicuramente l'estate prossima.</p>
-        <div class="review-author">
-          <div class="review-avatar">M</div>
-          <div>
-            <p class="review-name">Marco R.</p>
-            <p class="review-date">Luglio 2025 · La Spezia</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="review-card reveal" style="animation-delay:.2s">
-        <span class="superhost-badge">★ Superhost</span>
-        <div class="review-quote">"</div>
-        <div class="review-stars">
-          <span class="star" style="animation-delay:.1s">★</span>
-          <span class="star" style="animation-delay:.2s">★</span>
-          <span class="star" style="animation-delay:.3s">★</span>
-          <span class="star" style="animation-delay:.4s">★</span>
-          <span class="star" style="animation-delay:.5s">★</span>
-        </div>
-        <p class="review-text">Ottima posizione, a due passi dal centro di Salerno e vicino a tutto. I proprietari gentilissimi e disponibilissimi, appartamento curato nei minimi dettagli.</p>
-        <div class="review-author">
-          <div class="review-avatar">L</div>
-          <div>
-            <p class="review-name">Laura M.</p>
-            <p class="review-date">Agosto 2025 · Salerno</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="review-card reveal" style="animation-delay:.3s">
-        <div class="review-quote">"</div>
-        <div class="review-stars">
-          <span class="star" style="animation-delay:.1s">★</span>
-          <span class="star" style="animation-delay:.2s">★</span>
-          <span class="star" style="animation-delay:.3s">★</span>
-          <span class="star" style="animation-delay:.4s">★</span>
-          <span class="star" style="animation-delay:.5s">★</span>
-        </div>
-        <p class="review-text">Le Cinque Terre a portata di mano, appartamento moderno e accogliente. Il balcone con vista mare è stata la cosa più bella della nostra vacanza.</p>
-        <div class="review-author">
-          <div class="review-avatar">G</div>
-          <div>
-            <p class="review-name">Giulia T.</p>
-            <p class="review-date">Giugno 2025 · La Spezia</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="review-card reveal" style="animation-delay:.4s">
-        <div class="review-quote">"</div>
-        <div class="review-stars">
-          <span class="star" style="animation-delay:.1s">★</span>
-          <span class="star" style="animation-delay:.2s">★</span>
-          <span class="star" style="animation-delay:.3s">★</span>
-          <span class="star" style="animation-delay:.4s">★</span>
-          <span class="star" style="animation-delay:.5s">★</span>
-        </div>
-        <p class="review-text">Salerno è una città meravigliosa e l'appartamento è in posizione strategica perfetta. Tutto era esattamente come nelle foto, anzi meglio!</p>
-        <div class="review-author">
-          <div class="review-avatar">F</div>
-          <div>
-            <p class="review-name">Francesco B.</p>
-            <p class="review-date">Settembre 2025 · Salerno</p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===== INFO ===== -->
-<section id="info">
-  <div style="max-width: 1200px; margin: 0 auto;">
-    <div class="section-header reveal">
-      <span class="section-label">Informazioni Utili</span>
-      <h2 class="section-title">Tutto ciò che <em>devi sapere</em></h2>
-    </div>
-
-    <div class="info-grid">
-      <!-- Check-in / out -->
-      <div class="info-block reveal">
-        <h4>Orari & Regole</h4>
-        <div class="checkin-grid">
-          <div class="checkin-card">
-            <p class="time">15:00</p>
-            <p class="label">Check-in</p>
-          </div>
-          <div class="checkin-card">
-            <p class="time">11:00</p>
-            <p class="label">Check-out</p>
-          </div>
-        </div>
-        <div style="margin-top:20px;" class="tips-list">
-          <div class="tip-item">
-            <svg class="tip-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Animali domestici non ammessi
-          </div>
-          <div class="tip-item">
-            <svg class="tip-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Non è consentito fumare all'interno
-          </div>
-          <div class="tip-item">
-            <svg class="tip-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Feste ed eventi non consentiti
-          </div>
-          <div class="tip-item">
-            <svg class="tip-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            Self check-in con codice digitale
-          </div>
-        </div>
-      </div>
-
-      <!-- FAQ -->
-      <div class="info-block reveal">
-        <h4>Domande Frequenti</h4>
-        <div class="faq-item">
-          <div class="faq-q" onclick="toggleFaq(this)">
-            Come funziona la cancellazione?
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-          </div>
-          <div class="faq-a">Cancellazione gratuita entro 48 ore dalla prenotazione e fino a 7 giorni prima dell'arrivo. Dopo tale periodo la cancellazione prevede il rimborso del 50%.</div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-q" onclick="toggleFaq(this)">
-            È possibile il check-in anticipato?
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-          </div>
-          <div class="faq-a">Il check-in anticipato è possibile su richiesta, in base alla disponibilità. Contattateci via WhatsApp almeno 48 ore prima.</div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-q" onclick="toggleFaq(this)">
-            C'è il parcheggio disponibile?
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-          </div>
-          <div class="faq-a">L'appartamento di Salerno dispone di parcheggio privato. Per La Spezia ci sono parcheggi pubblici convenzionati nelle vicinanze.</div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-q" onclick="toggleFaq(this)">
-            Sono incluse le lenzuola e gli asciugamani?
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-          </div>
-          <div class="faq-a">Sì, lenzuola, federe e asciugamani sono inclusi nel prezzo. Per soggiorni superiori a 7 notti è previsto un cambio biancheria intermedio.</div>
-        </div>
-      </div>
-
-      <!-- Contatti -->
-      <div class="info-block reveal">
-        <h4>Contatti</h4>
-        <div class="contact-info">
-          <div class="contact-row">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <a href="mailto:info@sunnyflats.it">info@sunnyflats.it</a>
-          </div>
-          <div class="contact-row">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-            <a href="tel:+39XXXXXXXXXX">+39 339 298 0432</a>
-          </div>
-          <div class="contact-row">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            La Spezia (SP) · Salerno (SA)
-          </div>
-        </div>
-      </div>
-
-      <!-- Tips turistici -->
-      <div class="info-block reveal">
-        <h4>Consigli Turistici</h4>
-        <div class="tips-list">
-          <div class="tip-item">
-            <svg class="tip-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            La Spezia: acquista la Cinque Terre Card per treni e sentieri illimitati
-          </div>
-          <div class="tip-item">
-            <svg class="tip-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            Salerno: prenota il traghetto per Positano in anticipo d'estate
-          </div>
-          <div class="tip-item">
-            <svg class="tip-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            La sera, esplora il Castello Arechi di Salerno per viste panoramiche
-          </div>
-          <div class="tip-item">
-            <svg class="tip-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            Evita luglio/agosto per le Cinque Terre: giugno e settembre sono magici
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== FOOTER ===== -->
-<footer>
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <span class="nav-logo-text">Sunnyflats</span>
-      <p>Case vacanze premium in Liguria e Campania. Esperienze autentiche nei luoghi più belli d'Italia, con servizio curato e prenotazione diretta.</p>
-      <div class="footer-socials" style="margin-top:20px;">
-        <a href="https://www.airbnb.it" target="_blank" class="social-btn" title="Airbnb">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 4.5c1.243 0 2.25 1.007 2.25 2.25S13.243 9 12 9 9.75 7.993 9.75 6.75 10.757 4.5 12 4.5zm5.25 13.5H6.75a.75.75 0 01-.75-.75c0-3.722 2.695-6.75 6-6.75s6 3.028 6 6.75a.75.75 0 01-.75.75z"/></svg>
-        </a>
-        <a href="https://wa.me/39XXXXXXXXXX" target="_blank" class="social-btn" title="WhatsApp">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        </a>
-        <a href="https://www.instagram.com" target="_blank" class="social-btn" title="Instagram">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-        </a>
-      </div>
-    </div>
-    <div class="footer-col">
-      <h5>Navigazione</h5>
+    <nav class="nav-links" id="navLinks">
       <a href="#home">Home</a>
       <a href="#locations">Location</a>
       <a href="#apartments">Appartamenti</a>
-      <a href="#reviews">Recensioni</a>
       <a href="#info">Info</a>
+      <a href="#reviews">Recensioni</a>
+    </nav>
+
+    <div class="nav-socials">
+      <a href="https://www.instagram.com" target="_blank" class="social-btn" title="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+        </svg>
+      </a>
+      <a href="https://www.airbnb.it" target="_blank" class="social-btn" title="Airbnb">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 4a2 2 0 110 4 2 2 0 010-4zm-3.5 6h7l-3.5 5-3.5-5z"/>
+        </svg>
+      </a>
+      <a href="https://wa.me/393392980432" target="_blank" class="social-btn" title="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.48 2 2 6.48 2 12c0 1.77.47 3.43 1.28 4.87L2 22l5.3-1.25A9.95 9.95 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm-1.28 13.5c-.97-.55-1.84-1.28-2.55-2.15-.71-.87-1.18-1.83-1.18-2.85 0-.95.38-1.82 1-2.45.26-.27.6-.4.95-.4.1 0 .2 0 .28.02.35.05.65.27.82.6l.75 1.65c.15.33.1.72-.13 1l-.38.5c-.1.13-.12.3-.05.45.3.6.75 1.13 1.28 1.57.53.45 1.13.8 1.78.98.17.05.35 0 .47-.12l.45-.5c.25-.28.65-.35 1-.2l1.6.82c.33.17.53.52.5.9-.05.7-.38 1.35-.9 1.8-.5.43-1.13.67-1.78.67-1.2 0-2.35-.5-3.35-1.3l-.06-.04z"/>
+        </svg>
+      </a>
     </div>
-    <div class="footer-col">
-      <h5>Appartamenti</h5>
-      <a href="appartamento-laspezia.html">Vista Golfo — La Spezia</a>
-      <a href="appartamento-salerno.html">Balcone sul Mare — Salerno</a>
-    </div>
-    <div class="footer-col">
-      <h5>Contatti</h5>
-      <a href="mailto:info@sunnyflats.it">info@sunnyflats.it</a>
-      <a href="tel:+39XXXXXXXXXX">+39 XXX XXX XXXX</a>
-      <a href="https://wa.me/39XXXXXXXXXX" target="_blank">WhatsApp</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+
+
+<section id="home" class="hero">
+  <div class="hero-bg" style="background-image: url('IMMAGINI/obrellonespiaggia.jpg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-text">
+    <h1>La tua vacanza<br><em>al mare</em></h1>
+    <p>Appartamenti selezionati a La Spezia e Salerno,<br>a due passi dalle meraviglie d'Italia</p>
+    <div class="hero-buttons">
+      <a href="#apartments" class="btn btn-primary">Scopri gli appartamenti</a>
+      <a href="#locations"  class="btn btn-outline-white">Le nostre location</a>
     </div>
   </div>
-  <div class="footer-bottom">
-    <span>© 2026 Sunnyflats. Tutti i diritti riservati.</span>
-    <span>
-      <a href="https://www.iubenda.com/privacy-policy/82147052" class="iubenda-white iubenda-noiframe iubenda-embed" title="Privacy Policy ">Privacy Policy</a><script type="text/javascript">(function (w,d) {var loader = function () {var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src="https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s,tag);}; if(w.addEventListener){w.addEventListener("load", loader, false);}else if(w.attachEvent){w.attachEvent("onload", loader);}else{w.onload = loader;}})(window, document);</script>
+</section>
+
+
+<section id="locations" class="section">
+  <div class="container">
+    <h2 class="section-title">Le nostre location</h2>
+    <p class="section-sub">Scelti tra i luoghi più belli d'Italia</p>
+
+    <div class="locations-grid">
+
+     
+      <div class="location-card">
+        <div class="slider-wrap">
+          <div class="slider" id="slider-ls">
+            <div class="slide"><img src="IMMAGINI/5terre (1).jpg" alt="Cinque Terre" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/5terre (2).jpg" alt="Cinque Terre" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/5terre (3).jpg" alt="Cinque Terre" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/5terre (4).jpg" alt="Cinque Terre" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/5terre (5).jpg" alt="Cinque Terre" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/5terre (6).jpg" alt="Cinque Terre" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/5terre (7).jpg" alt="Cinque Terre" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/5terre (8).jpg" alt="Cinque Terre" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/5terre2.jpg"    alt="Cinque Terre" loading="lazy"></div>
+          </div>
+          <button class="sl-prev" data-target="slider-ls">&#10094;</button>
+          <button class="sl-next" data-target="slider-ls">&#10095;</button>
+        </div>
+        <div class="location-info">
+          <span class="tag">Liguria</span>
+          <h3>La Spezia</h3>
+          <p>Porta d'accesso alle leggendarie Cinque Terre, con borghi colorati aggrappati alle scogliere e acque cristalline del Mar Ligure.</p>
+          <div class="chips">
+            <span>🏖 Cinque Terre a 15 min</span>
+            <span>⛵ Porto turistico</span>
+            <span>🍷 Enoturismo DOC</span>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="location-card">
+        <div class="slider-wrap">
+          <div class="slider" id="slider-sa">
+            <div class="slide"><img src="IMMAGINI/istockphoto-1125971379-612x612.jpg" alt="Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/istockphoto-1167644092-612x612.jpg" alt="Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/istockphoto-1199574969-612x612.jpg" alt="Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/istockphoto-1422561603-612x612.jpg" alt="Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/istockphoto-1507300496-612x612.jpg" alt="Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/salerno.jpg"  alt="Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/salerno2.jpg" alt="Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/salerno3.jpg" alt="Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/street-scape-positano-italy.jpg" alt="Positano" loading="lazy"></div>
+          </div>
+          <button class="sl-prev" data-target="slider-sa">&#10094;</button>
+          <button class="sl-next" data-target="slider-sa">&#10095;</button>
+        </div>
+        <div class="location-info">
+          <span class="tag">Campania</span>
+          <h3>Salerno</h3>
+          <p>Porta d'ingresso della Costiera Amalfitana, con il lungomare elegante e Positano, Ravello e Amalfi a portata di traghetto.</p>
+          <div class="chips">
+            <span>🌊 Costiera Amalfitana</span>
+            <span>🏛 Centro storico UNESCO</span>
+            <span>🍋 Limoncello artigianale</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="apartments" class="section section-gray">
+  <div class="container">
+    <h2 class="section-title">I nostri appartamenti</h2>
+    <p class="section-sub">Spazi curati per rendere indimenticabile il tuo soggiorno</p>
+
+    <div class="apt-grid">
+
+    
+      <div class="apt-card">
+        <div class="slider-wrap">
+          <div class="slider" id="slider-apt-ls">
+            <div class="slide"><img src="IMMAGINI/la spezia (1).jpg" alt="Appartamento La Spezia" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/la spezia (2).jpg" alt="Appartamento La Spezia" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/la spezia (3).jpg" alt="Appartamento La Spezia" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/la spezia (4).jpg" alt="Appartamento La Spezia" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/la spezia (5).jpg" alt="Appartamento La Spezia" loading="lazy"></div>
+          </div>
+          <button class="sl-prev" data-target="slider-apt-ls">&#10094;</button>
+          <button class="sl-next" data-target="slider-apt-ls">&#10095;</button>
+        </div>
+        <div class="apt-body">
+          <p class="apt-location">📍 La Spezia, Liguria</p>
+          <h3>Villa del Golfo</h3>
+          <p class="apt-desc">Luminoso appartamento con vista mare. WiFi ultraveloce, cucina completa, aria condizionata. A pochi passi dalle Cinque Terre.</p>
+          <div class="apt-specs">
+            <span>🛏 2 camere</span>
+            <span>🚿 1 bagno</span>
+            <span>👥 4 ospiti</span>
+          </div>
+          <div class="apt-price">da <strong>€ 120</strong> / notte</div>
+          <a href="appartamento-laspezia.html" class="btn btn-primary" style="width:100%;text-align:center;display:block">Visualizza dettagli</a>
+        </div>
+      </div>
+
+  
+      <div class="apt-card">
+        <div class="slider-wrap">
+          <div class="slider" id="slider-apt-sa">
+            <div class="slide"><img src="IMMAGINI/salerno (1).jpg" alt="Appartamento Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/salerno (2).jpg" alt="Appartamento Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/salerno (3).jpg" alt="Appartamento Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/salerno (4).jpg" alt="Appartamento Salerno" loading="lazy"></div>
+            <div class="slide"><img src="IMMAGINI/salerno (5).jpg" alt="Appartamento Salerno" loading="lazy"></div>
+          </div>
+          <button class="sl-prev" data-target="slider-apt-sa">&#10094;</button>
+          <button class="sl-next" data-target="slider-apt-sa">&#10095;</button>
+        </div>
+        <div class="apt-body">
+          <p class="apt-location">📍 Salerno, Campania</p>
+          <h3>Terrazza Amalfitana</h3>
+          <p class="apt-desc">Elegante appartamento con balcone panoramico sulla costiera. Cucina attrezzata, parcheggio incluso. Vicino al porto dei traghetti.</p>
+          <div class="apt-specs">
+            <span>🛏 1 camera</span>
+            <span>🚿 1 bagno</span>
+            <span>👥 3 ospiti</span>
+          </div>
+          <div class="apt-price">da <strong>€ 95</strong> / notte</div>
+          <a href="appartamento-salerno.html" class="btn btn-primary" style="width:100%;text-align:center;display:block">Visualizza dettagli</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="section">
+  <div class="container">
+    <h2 class="section-title">Recensioni</h2>
+    <p class="section-sub">Cosa dicono i nostri ospiti</p>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Vacanza perfetta! Appartamento pulito e vista spettacolare. Torneremo sicuramente!"</p>
+        <strong>— Marco R.</strong>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Ottima posizione e host gentilissimo. A due passi dal lungomare, comodissimo per la costiera."</p>
+        <strong>— Laura C.</strong>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Appartamento esattamente come in foto. Pulitissimo e con tutto il necessario. Top!"</p>
+        <strong>— Giulia M.</strong>
+      </div>
+    </div>
+  </div>
+</section>
+>
+<section id="info" class="section section-gray">
+  <div class="container">
+    <h2 class="section-title">Informazioni utili</h2>
+
+    <div class="info-grid">
+      <div class="info-box">
+        <span class="info-icon">🕐</span>
+        <h4>Check-in / Check-out</h4>
+        <p>Check-in dalle <strong>15:00</strong><br>Check-out entro le <strong>11:00</strong></p>
+      </div>
+      <div class="info-box">
+        <span class="info-icon">❌</span>
+        <h4>Cancellazione</h4>
+        <p>Gratuita fino a 7 giorni prima. Entro 7 giorni rimborso 50%.</p>
+      </div>
+      <div class="info-box">
+        <span class="info-icon">🐾</span>
+        <h4>Animali</h4>
+        <p>Animali piccola taglia ammessi previo accordo.</p>
+      </div>
+      <div class="info-box">
+        <span class="info-icon">✉️</span>
+        <h4>Contatti</h4>
+        <p><a href="mailto:info@sunnyflats.it">info@sunnyflats.it</a><br>
+           <a href="https://wa.me/39XXXXXXXXXX" target="_blank">WhatsApp</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <span>☀ Sunnyflats</span>
+      <p>Appartamenti vacanze in Liguria e Campania</p>
+    </div>
+    <div class="footer-links">
+       <a href="https://www.iubenda.com/privacy-policy/82147052" class="iubenda-white iubenda-noiframe iubenda-embed" title="Privacy Policy ">Privacy Policy</a><script type="text/javascript">(function (w,d) {var loader = function () {var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src="https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s,tag);}; if(w.addEventListener){w.addEventListener("load", loader, false);}else if(w.attachEvent){w.attachEvent("onload", loader);}else{w.onload = loader;}})(window, document);</script>
       <a href="https://www.iubenda.com/privacy-policy/82147052/cookie-policy" class="iubenda-white iubenda-noiframe iubenda-embed" title="Cookie Policy ">Cookie Policy</a><script type="text/javascript">(function (w,d) {var loader = function () {var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src="https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s,tag);}; if(w.addEventListener){w.addEventListener("load", loader, false);}else if(w.attachEvent){w.attachEvent("onload", loader);}else{w.onload = loader;}})(window, document);</script>
-    </span>
+      <a href="mailto:info@sunnyflats.it">Contatti</a>
+    </div>
+    <p class="footer-copy">© 2026 Sunnyflats – Tutti i diritti riservati</p>
   </div>
 </footer>
 
-<!-- ===== FLOATING BUTTONS ===== -->
-<div class="fab-wrap">
-  <button class="fab-btn fab-top" id="fabTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Torna su">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
-  </button>
-  <a href="https://wa.me/39XXXXXXXXXX" target="_blank" class="fab-btn fab-wa" title="Contattaci su WhatsApp">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  </a>
-</div>
+<a href="https://wa.me/393392980432" target="_blank" class="float-wa" title="Scrivici su WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+    <path d="M12 2C6.48 2 2 6.48 2 12c0 1.77.47 3.43 1.28 4.87L2 22l5.3-1.25A9.95 9.95 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm-1.28 13.5c-.97-.55-1.84-1.28-2.55-2.15-.71-.87-1.18-1.83-1.18-2.85 0-.95.38-1.82 1-2.45.26-.27.6-.4.95-.4.1 0 .2 0 .28.02.35.05.65.27.82.6l.75 1.65c.15.33.1.72-.13 1l-.38.5c-.1.13-.12.3-.05.45.3.6.75 1.13 1.28 1.57.53.45 1.13.8 1.78.98.17.05.35 0 .47-.12l.45-.5c.25-.28.65-.35 1-.2l1.6.82c.33.17.53.52.5.9-.05.7-.38 1.35-.9 1.8-.5.43-1.13.67-1.78.67-1.2 0-2.35-.5-3.35-1.3l-.06-.04z"/>
+  </svg>
+</a>
+
+<button class="back-top" id="backTop" title="Torna su">↑</button>
 
 <script>
-// ----- Navbar scroll -----
 const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {
-  navbar.classList.toggle('scrolled', window.scrollY > 40);
-  document.getElementById('fabTop').classList.toggle('visible', window.scrollY > 400);
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
 });
 
-// ----- Hero BG parallax load -----
-const heroBg = document.getElementById('heroBg');
-const heroImg = new Image();
-heroImg.src = 'IMMAGINI/obrellonespiaggia.jpg';
-heroImg.onload = () => heroBg.classList.add('loaded');
-
-// ----- Mobile menu -----
 const hamburger = document.getElementById('hamburger');
-const mobileMenu = document.getElementById('mobileMenu');
+const navLinks  = document.getElementById('navLinks');
+
 hamburger.addEventListener('click', () => {
-  hamburger.classList.toggle('active');
-  mobileMenu.classList.toggle('open');
-  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+  hamburger.classList.toggle('open');
+  navLinks.classList.toggle('open');
 });
-function closeMobile() {
-  hamburger.classList.remove('active');
-  mobileMenu.classList.remove('open');
-  document.body.style.overflow = '';
-}
 
-// ----- Slider navigation -----
-function slideLeft(btn) {
-  const slider = btn.closest('.loc-slider-wrap').querySelector('.loc-slider');
-  slider.scrollBy({ left: -340, behavior: 'smooth' });
-}
-function slideRight(btn) {
-  const slider = btn.closest('.loc-slider-wrap').querySelector('.loc-slider');
-  slider.scrollBy({ left: 340, behavior: 'smooth' });
-}
-
-// Auto-scroll location sliders
-function autoSlide(sliderId) {
-  const slider = document.getElementById(sliderId);
-  if (!slider) return;
-  let dir = 1;
-  setInterval(() => {
-    const max = slider.scrollWidth - slider.clientWidth;
-    if (slider.scrollLeft >= max - 10) dir = -1;
-    if (slider.scrollLeft <= 10) dir = 1;
-    slider.scrollBy({ left: dir * 340, behavior: 'smooth' });
-  }, 4000);
-}
-autoSlide('sliderSpezia');
-autoSlide('sliderSalerno');
-
-// ----- FAQ toggle -----
-function toggleFaq(el) {
-  const item = el.closest('.faq-item');
-  const isOpen = item.classList.contains('open');
-  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
-  if (!isOpen) item.classList.add('open');
-}
-
-// ----- Reveal on scroll -----
-const revealEls = document.querySelectorAll('.reveal');
-const revealObs = new IntersectionObserver((entries) => {
-  entries.forEach((e, i) => {
-    if (e.isIntersecting) {
-      e.target.style.transitionDelay = (i * 0.05) + 's';
-      e.target.classList.add('visible');
-      revealObs.unobserve(e.target);
-    }
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    navLinks.classList.remove('open');
   });
-}, { threshold: 0.12 });
-revealEls.forEach(el => revealObs.observe(el));
+});
 
-// ----- Search scroll helper -----
-function scrollToApartments() {
-  document.getElementById('apartments').scrollIntoView({ behavior: 'smooth' });
+const sliderState = {};
+
+function initSlider(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const slides = el.querySelectorAll('.slide');
+  sliderState[id] = { current: 0, total: slides.length };
 }
 
-// ----- Lazy load images -----
-if ('IntersectionObserver' in window) {
-  const imgObs = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        const img = e.target;
-        if (img.dataset.src) { img.src = img.dataset.src; img.removeAttribute('data-src'); }
-        imgObs.unobserve(img);
-      }
-    });
-  }, { rootMargin: '200px' });
-  document.querySelectorAll('img[loading="lazy"]').forEach(img => imgObs.observe(img));
+function goTo(id, index) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const state = sliderState[id];
+  state.current = (index + state.total) % state.total;
+  el.style.transform = `translateX(-${state.current * 100}%)`;
 }
+
+document.querySelectorAll('.sl-prev, .sl-next').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const id  = btn.dataset.target;
+    const dir = btn.classList.contains('sl-next') ? 1 : -1;
+    goTo(id, sliderState[id].current + dir);
+  });
+});
+
+
+['slider-ls', 'slider-sa', 'slider-apt-ls', 'slider-apt-sa'].forEach(initSlider);
+
+// Autoplay location sliders
+setInterval(() => goTo('slider-ls',     sliderState['slider-ls'].current     + 1), 4000);
+setInterval(() => goTo('slider-sa',     sliderState['slider-sa'].current     + 1), 4600);
+
+const backTop = document.getElementById('backTop');
+window.addEventListener('scroll', () => {
+  backTop.classList.toggle('visible', window.scrollY > 400);
+});
+backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 </script>
 
 </body>
